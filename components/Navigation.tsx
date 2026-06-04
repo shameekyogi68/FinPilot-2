@@ -132,10 +132,10 @@ export function Navigation() {
           {/* User Account Card */}
           <div className="flex items-center gap-3 px-3 py-3 mt-2 rounded-[14px] bg-gradient-to-r from-[rgba(124,58,237,0.05)] to-transparent border border-[rgba(124,58,237,0.08)]">
             <div className="relative w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 bg-gradient-to-br from-[#EDE9FE] to-[#DDD6FE] shadow-[0_0_0_2px_rgba(124,58,237,0.15),0_2px_8px_rgba(124,58,237,0.15)]">
-              <span className="text-[11px] font-bold text-[#6D28D9] leading-none select-none">SY</span>
+              <span className="text-[11px] font-bold text-[#6D28D9] leading-none select-none">Y</span>
             </div>
             <div className="flex-1 min-w-0">
-              <p className="text-[13px] font-semibold text-[#0F0E17] truncate leading-tight">Shameek Yogi</p>
+              <p className="text-[13px] font-semibold text-[#0F0E17] truncate leading-tight">Yogeesh</p>
               <p className="text-[11px] text-[#8B89A0] leading-tight">Premium Member</p>
             </div>
             <div className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_6px_rgba(52,211,153,0.5)]" />

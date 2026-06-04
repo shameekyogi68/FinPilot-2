@@ -88,7 +88,7 @@ export default function Home() {
         <div className="flex items-start justify-between gap-4">
           <div>
             <h1 className="text-[24px] font-semibold text-[#0F0E17] leading-tight">
-              Good morning, <span className="text-gradient">Shameek</span>
+              Good morning, <span className="text-gradient">Yogeesh</span>
             </h1>
             <p className="text-[14px] text-[#8B89A0] mt-1 font-variant-tabular">
               {dateLabel}

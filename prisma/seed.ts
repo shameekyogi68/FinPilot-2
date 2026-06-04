@@ -8,9 +8,11 @@ async function main() {
   // Create default profile
   const profile = await prisma.profile.upsert({
     where: { id: 1 },
-    update: {},
+    update: {
+      name: 'Yogeesh',
+    },
     create: {
-      name: 'Shameek Yogi',
+      name: 'Yogeesh',
       email: null,
       currency: 'INR',
       monthly_income: 0,

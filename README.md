@@ -80,8 +80,8 @@ The app includes automatic backup functionality:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/shameekyogi68/FinPilot.git
-cd FinPilot
+git clone https://github.com/shameekyogi68/FinPilot-2.git
+cd FinPilot-2
 ```
 
 2. Install dependencies:
@@ -144,7 +144,7 @@ npx prisma studio
 ## Project Structure
 
 ```
-finpilot/
+finpilot-2/
 ├── app/                    # Next.js app directory
 │   ├── api/               # API routes
 │   ├── dashboard/         # Dashboard pages

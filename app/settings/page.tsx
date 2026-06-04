@@ -39,7 +39,7 @@ type SettingsState = {
 }
 
 const initialState: SettingsState = {
-  name: "Shameek Yogi",
+  name: "Yogeesh",
   email: "",
   currency: "INR",
   monthlyIncome: "0",

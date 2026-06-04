@@ -132,7 +132,7 @@ export async function POST(request: Request) {
         const profileData = profile as { name?: string; email?: string; currency?: string; monthly_income?: unknown; savings_target?: unknown; theme?: string; default_month_view?: string; ai_enabled?: unknown }
         await tx.profile.create({
           data: {
-            name: profileData.name || "Shameek Yogi",
+            name: profileData.name || "Yogeesh",
             email: profileData.email || null,
             currency: profileData.currency || "INR",
             monthly_income: Number(profileData.monthly_income) || 0,
