@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "node scripts/prisma-env.mjs generate && next build",
-    "vercel-build": "node scripts/prisma-env.mjs generate && next build",
+    "vercel-build": "node scripts/prisma-env.mjs generate && node scripts/prisma-env.mjs db push && next build",
     "start": "next start",
     "lint": "eslint",
     "lint:fix": "eslint --fix",
